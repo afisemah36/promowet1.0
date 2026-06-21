@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+
+<html dir="rtl" lang="ar"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-error-container": "#93000a",
+                    "surface-dim": "#d8dadc",
+                    "on-primary-fixed": "#40000c",
+                    "secondary-fixed": "#ffdbca",
+                    "on-secondary-fixed": "#341100",
+                    "surface-tint": "#be0037",
+                    "on-tertiary-fixed-variant": "#3f465c",
+                    "surface-container-lowest": "#ffffff",
+                    "on-primary-fixed-variant": "#920028",
+                    "surface-container-high": "#e6e8ea",
+                    "background": "#f7f9fb",
+                    "on-secondary": "#ffffff",
+                    "on-surface-variant": "#5c3f40",
+                    "surface": "#f7f9fb",
+                    "on-error": "#ffffff",
+                    "primary-fixed-dim": "#ffb3b6",
+                    "inverse-on-surface": "#eff1f3",
+                    "surface-bright": "#f7f9fb",
+                    "tertiary-container": "#6c738a",
+                    "surface-container": "#eceef0",
+                    "error": "#ba1a1a",
+                    "tertiary": "#535b71",
+                    "on-tertiary-fixed": "#131b2e",
+                    "tertiary-fixed": "#dae2fd",
+                    "primary-container": "#e11d48",
+                    "primary": "#b80035",
+                    "tertiary-fixed-dim": "#bec6e0",
+                    "on-surface": "#191c1e",
+                    "surface-container-low": "#f2f4f6",
+                    "outline": "#906f70",
+                    "secondary-container": "#fd761a",
+                    "surface-container-highest": "#e0e3e5",
+                    "primary-fixed": "#ffdada",
+                    "inverse-primary": "#ffb3b6",
+                    "on-tertiary": "#ffffff",
+                    "secondary-fixed-dim": "#ffb690",
+                    "on-background": "#191c1e",
+                    "surface-variant": "#e0e3e5",
+                    "error-container": "#ffdad6",
+                    "on-primary-container": "#fffaf9",
+                    "on-primary": "#ffffff",
+                    "on-secondary-container": "#5c2400",
+                    "on-secondary-fixed-variant": "#783200",
+                    "inverse-surface": "#2d3133",
+                    "on-tertiary-container": "#fcfaff",
+                    "outline-variant": "#e5bdbe",
+                    "secondary": "#9d4300"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "stack-md": "16px",
+                    "stack-lg": "24px",
+                    "stack-sm": "8px",
+                    "margin-mobile": "16px",
+                    "base": "4px",
+                    "gutter": "12px",
+                    "margin-desktop": "32px"
+            },
+            "fontFamily": {
+                    "body-md": ["Manrope"],
+                    "price-lg": ["Manrope"],
+                    "display-lg-mobile": ["Manrope"],
+                    "title-lg": ["Manrope"],
+                    "label-bold": ["Manrope"],
+                    "headline-md": ["Manrope"],
+                    "display-lg": ["Manrope"],
+                    "body-sm": ["Manrope"],
+                    "headline-md-mobile": ["Manrope"],
+                    "label-bold-mobile": ["Manrope"]
+            },
+            "fontSize": {
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "price-lg": ["22px", {"lineHeight": "28px", "fontWeight": "800"}],
+                    "display-lg-mobile": ["24px", {"lineHeight": "32px", "fontWeight": "800"}],
+                    "title-lg": ["18px", {"lineHeight": "24px", "fontWeight": "600"}],
+                    "label-bold": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "700"}],
+                    "label-bold-mobile": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "700"}],
+                    "headline-md": ["20px", {"lineHeight": "28px", "fontWeight": "700"}],
+                    "headline-md-mobile": ["20px", {"lineHeight": "28px", "fontWeight": "700"}],
+                    "display-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                    "body-sm": ["14px", {"lineHeight": "20px", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        ::-webkit-scrollbar { display: none; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background font-body-md text-on-background min-h-screen pb-24">
+<!-- TopAppBar -->
+<header class="bg-surface/80 backdrop-blur-md sticky top-0 z-50 shadow-sm border-b border-white/10 flex justify-between items-center w-full px-margin-mobile h-16">
+<div class="flex items-center gap-2">
+<button class="p-2 hover:bg-primary-container/10 transition-colors rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-primary" data-icon="menu">menu</span>
+</button>
+<h1 class="text-headline-md-mobile font-headline-md-mobile font-extrabold text-primary">تخفيضات سيدي بوزيد</h1>
+</div>
+<button class="p-2 hover:bg-primary-container/10 transition-colors rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-primary" data-icon="search">search</span>
+</button>
+</header>
+<main class="max-w-md mx-auto">
+<!-- Search Bar Section -->
+<section class="px-margin-mobile mt-stack-md">
+<div class="relative group">
+<input class="w-full h-14 bg-surface-container-low border-none rounded-xl px-12 focus:ring-2 focus:ring-primary/20 text-body-md transition-all" placeholder="شنوة تحب تلقى اليوم؟" type="text"/>
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-on-surface-variant" data-icon="search">search</span>
+<span class="material-symbols-outlined absolute right-4 top-1/2 -translate-y-1/2 text-primary" data-icon="tune">tune</span>
+</div>
+</section>
+<!-- Hero Banner -->
+<section class="mt-stack-lg px-margin-mobile">
+<div class="relative h-48 rounded-[24px] overflow-hidden shadow-lg group">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A vibrant commercial marketplace scene with bright warm lighting, showcasing a modern shopping center atmosphere. The image uses a warm secondary orange and white color palette to evoke a sense of excitement and urgency. High-quality photography style with shallow depth of field, focusing on a group of happy shoppers carrying stylish bags under soft morning sunlight." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCLw4f7f7a6hpjzY6HVeSXMOwsgZXyI5L-pzmoSCv6EcsCxACo3uyL_9s2QLa05nRUO2PdOD3ca94kK4M4YYXoiflginWLeFDseUZvq9GIJB0EuxclBwsewRztQwHtRzIc8eeQ64lkZyvzPEAr9Urly72PrcQTuEMh_4MhHrvj70EVHnB2fXl76ZP10byN2doJx53xBu41jCAogbz0CZhJtWVXJd--J0ojiGGeKML38GzKiy8ImZUVLFmoIsB7AsliW4HTRtWa0Ju3Z"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent flex flex-col justify-end p-6">
+<span class="bg-secondary-container text-white text-label-bold px-3 py-1 rounded-full w-fit mb-2">فرصة ما تتفلتش</span>
+<h2 class="text-white font-display-lg-mobile text-display-lg-mobile leading-tight">تخفيضات العيد هبطت!</h2>
+<p class="text-white/90 text-body-sm">أقوى العروض في سيدي بوزيد موجودة لهنا</p>
+</div>
+</div>
+</section>
+<!-- Categories Grid -->
+<section class="mt-stack-lg">
+<div class="flex justify-between items-center px-margin-mobile mb-4">
+<h3 class="font-headline-md text-headline-md">أقسامنا</h3>
+<button class="text-primary font-label-bold text-label-bold">شوف الكل</button>
+</div>
+<div class="flex overflow-x-auto gap-4 px-margin-mobile pb-4 no-scrollbar">
+<!-- 🍔 ماكلة -->
+<div class="flex-shrink-0 flex flex-col items-center gap-2">
+<div class="w-16 h-16 rounded-2xl bg-primary-fixed flex items-center justify-center shadow-sm">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="restaurant">restaurant</span>
+</div>
+<span class="text-label-bold font-label-bold">ماكلة</span>
+</div>
+<!-- ☕ قهاوي -->
+<div class="flex-shrink-0 flex flex-col items-center gap-2">
+<div class="w-16 h-16 rounded-2xl bg-white flex items-center justify-center shadow-sm border border-surface-variant">
+<span class="material-symbols-outlined text-secondary text-3xl" data-icon="coffee">coffee</span>
+</div>
+<span class="text-label-bold font-label-bold">قهاوي</span>
+</div>
+<!-- 👕 ملابس -->
+<div class="flex-shrink-0 flex flex-col items-center gap-2">
+<div class="w-16 h-16 rounded-2xl bg-white flex items-center justify-center shadow-sm border border-surface-variant">
+<span class="material-symbols-outlined text-tertiary text-3xl" data-icon="checkroom">checkroom</span>
+</div>
+<span class="text-label-bold font-label-bold">ملابس</span>
+</div>
+<!-- 💄 تجميل -->
+<div class="flex-shrink-0 flex flex-col items-center gap-2">
+<div class="w-16 h-16 rounded-2xl bg-white flex items-center justify-center shadow-sm border border-surface-variant">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="content_cut">content_cut</span>
+</div>
+<span class="text-label-bold font-label-bold">تجميل</span>
+</div>
+<!-- 🏋️ رياضة -->
+<div class="flex-shrink-0 flex flex-col items-center gap-2">
+<div class="w-16 h-16 rounded-2xl bg-white flex items-center justify-center shadow-sm border border-surface-variant">
+<span class="material-symbols-outlined text-secondary text-3xl" data-icon="fitness_center">fitness_center</span>
+</div>
+<span class="text-label-bold font-label-bold">رياضة</span>
+</div>
+</div>
+</section>
+<!-- Strongest Deals Section -->
+<section class="mt-stack-lg px-margin-mobile">
+<div class="flex justify-between items-center mb-6">
+<div>
+<h3 class="font-headline-md text-headline-md">أقوى التخفيضات اليوم</h3>
+<p class="text-body-sm text-on-surface-variant">عروض سخونة ما تفوتكش</p>
+</div>
+<div class="bg-secondary-container/10 px-3 py-1 rounded-full flex items-center gap-1">
+<span class="w-2 h-2 rounded-full bg-secondary-container animate-pulse"></span>
+<span class="text-secondary font-label-bold text-[10px]">LIVE</span>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<!-- Deal Card 1 -->
+<div class="bg-surface-container-lowest rounded-[24px] p-3 shadow-sm border border-surface-variant/20 group active:scale-95 transition-transform">
+<div class="relative aspect-square rounded-[20px] overflow-hidden mb-3">
+<img class="w-full h-full object-cover" data-alt="A gourmet restaurant platter featuring traditional Tunisian cuisine with vibrant red harissa accents and fresh ingredients. The lighting is soft and cinematic, highlighting the steam rising from the hot food. The image follows a high-end editorial food photography style with a clean, bright, white-table background and a warm, inviting atmosphere." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC_JYpNEU8f-CatLrH4mwPsTufKfA-j7rQaLlR_JVOCG5d4yOvdobIB5GAzZWo_Q8HsEVYK47aJWQAS50mOrBY8-cwI6a0jIUKR9A9ENEhHN9_3C0NhUbXIceLqiZ6II9v9VLD1lpdvEUM07ZavF74YKYAzybID0xHVKi3zRCcxy10F0VNgdw1r3WAA6mZWODAe0RhmrCwxbJzxOzRogc0lRIwKh16xDgpnqPT3zExDEaSZItpTttPQtfw_Yb-ht5vmwlzJT1TINjx_"/>
+<div class="absolute top-2 right-2 glass-card rounded-full px-2 py-1 flex items-center gap-1">
+<span class="text-primary font-label-bold">-40%</span>
+</div>
+</div>
+<h4 class="font-title-lg text-title-lg truncate">وجبة عائلية فاخرة</h4>
+<div class="flex items-center gap-2 mt-1">
+<span class="text-primary font-price-lg text-price-lg">45DT</span>
+<span class="text-on-surface-variant line-through text-body-sm">75DT</span>
+</div>
+<button class="w-full mt-3 bg-primary text-white py-2 rounded-xl font-label-bold text-label-bold shadow-md shadow-primary/20">شوف العرض</button>
+</div>
+<!-- Deal Card 2 -->
+<div class="bg-surface-container-lowest rounded-[24px] p-3 shadow-sm border border-surface-variant/20 group active:scale-95 transition-transform">
+<div class="relative aspect-square rounded-[20px] overflow-hidden mb-3">
+<img class="w-full h-full object-cover" data-alt="A modern fashion boutique display featuring elegant apparel in a bright, minimalist setting. The lighting is high-key and professional, focusing on the textures of the clothing. The color palette is dominated by clean whites and vibrant red accents, reflecting a trendy, upbeat retail vibe with a professional and secure atmosphere." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDRiYeKaMdnJ_DKImCGIfdKPhvE7FuaVhLLdArLZ0nxMx4KRn6XeVhgAkD0EEUZ1ISBt-Q6kZiTGbtc5KrMLan2s1cN3OOdv6l0Tfs-sUpFSjuOdE-8J65fR4TENfgT1Vw59LXLeQB5vbNo2lFEJXekm9V0TuCG19-qlMN46RDwvHZ0EoXh_7XkGwyJFf34YQDI7LveWNaf4PjeumFxRlk3K2Y2oAo5embSzhOjrwFGcc6JNqElJ00GbtbdcFFjytnGt4rKXaEwXSr2"/>
+<div class="absolute top-2 right-2 glass-card rounded-full px-2 py-1 flex items-center gap-1">
+<span class="text-primary font-label-bold">-25%</span>
+</div>
+</div>
+<h4 class="font-title-lg text-title-lg truncate">كوليكسيون جديدة</h4>
+<div class="flex items-center gap-2 mt-1">
+<span class="text-primary font-price-lg text-price-lg">120DT</span>
+<span class="text-on-surface-variant line-through text-body-sm">160DT</span>
+</div>
+<button class="w-full mt-3 bg-primary text-white py-2 rounded-xl font-label-bold text-label-bold shadow-md shadow-primary/20">شوف العرض</button>
+</div>
+</div>
+</section>
+<!-- New in Sidi Bouzid -->
+<section class="mt-stack-lg mb-stack-lg">
+<div class="flex justify-between items-center px-margin-mobile mb-4">
+<h3 class="font-headline-md text-headline-md">جديد سيدي بوزيد</h3>
+<span class="material-symbols-outlined text-primary" data-icon="new_releases">new_releases</span>
+</div>
+<div class="px-margin-mobile space-y-4">
+<!-- List Item 1 -->
+<div class="flex gap-4 p-4 bg-white rounded-2xl shadow-sm hover:shadow-md transition-shadow">
+<div class="w-24 h-24 rounded-xl overflow-hidden flex-shrink-0">
+<img class="w-full h-full object-cover" data-alt="A professional medical clinic interior that feels modern, clean, and welcoming. Soft natural lighting through large windows illuminates a serene reception area with white and light gray tones. The mood is calm and professional, emphasizing health and wellness in a contemporary Tunisian setting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC0UkWxCacft7RUUtOlS71MCzq7zwY7ZuLHIyDnewqRiTJxC89wErSpX4PNVeVLEBB0LyLw-M_6NWvnwaAgzKurmG7VMJjXDmuor1ZX1Rx1a18yjKtqsL-ayaiyPz-pYwcART9c4wMt9TJiOlqBP6KeRP66aUBWtbwMuMgr9gR0BkoFTseM_58boYaSXuyrNxqKgzowP9-PMMbY9VqacLDIQKKN7zXJec0mNgIpQI-QTseWnZfqSPashEkn7-orRENMzZz_O0CvWsH6"/>
+</div>
+<div class="flex flex-col justify-between py-1">
+<div>
+<h4 class="font-title-lg text-title-lg">مركز صحي "الأمل"</h4>
+<p class="text-body-sm text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]" data-icon="location_on">location_on</span> وسط البلاد
+                            </p>
+</div>
+<span class="text-secondary font-label-bold text-label-bold">تخفيض 15% على الفحوصات</span>
+</div>
+</div>
+<!-- List Item 2 -->
+<div class="flex gap-4 p-4 bg-white rounded-2xl shadow-sm hover:shadow-md transition-shadow">
+<div class="w-24 h-24 rounded-xl overflow-hidden flex-shrink-0">
+<img class="w-full h-full object-cover" data-alt="A modern education and training center with people engaged in a collaborative learning environment. Bright, energetic atmosphere with pops of orange and red colors. High-key lighting, minimalist decor, and a focus on community-centric digital convenience in a Tunisian context." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBJP3SccqmlPimPzig_r60kXYVlM_KpcJU_RHlXuermTzutYSKW9tOpKHrSQgj8D9LEY4ppvb1SeY8VGdAhS_dscQecJSOKcDasrpsqKng6MC7gcGQyoZaV8szFemvKPmChYT_vLexqQmyTr4tJYwpQYPQVhV6_gXBgF3aqM0kwNP5DSJxvh9K9GiRrea5p3dU8yduIf54LCqQo-8gbSNO9irAluDy48w-OhurweASHPS_ILw0PZQ7UTfenOk4v6XZnyJTf49tvkC_s"/>
+</div>
+<div class="flex flex-col justify-between py-1">
+<div>
+<h4 class="font-title-lg text-title-lg">أكاديمية النجاح</h4>
+<p class="text-body-sm text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]" data-icon="location_on">location_on</span> نهج الجمهورية
+                            </p>
+</div>
+<span class="text-secondary font-label-bold text-label-bold">تربصات صيفية -20%</span>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 py-3 pb-safe bg-surface/80 backdrop-blur-md border-t border-white/10 shadow-[0px_-4px_20px_rgba(15,23,42,0.05)] rounded-t-xl">
+<!-- الرئيسية -->
+<a class="flex flex-col items-center justify-center text-primary dark:text-primary-fixed-dim bg-primary-fixed/20 rounded-xl px-3 py-1 scale-90 transition-transform duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="home" style="font-variation-settings: 'FILL' 1;">home</span>
+<span class="text-label-bold font-label-bold mt-1">الرئيسية</span>
+</a>
+<!-- إكتشف -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:bg-surface-container-high transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="explore">explore</span>
+<span class="text-label-bold font-label-bold mt-1">إكتشف</span>
+</a>
+<!-- المفضلة -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:bg-surface-container-high transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="favorite">favorite</span>
+<span class="text-label-bold font-label-bold mt-1">المفضلة</span>
+</a>
+<!-- التنبيهات -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:bg-surface-container-high transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+<span class="text-label-bold font-label-bold mt-1">التنبيهات</span>
+</a>
+<!-- حسابي -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:bg-surface-container-high transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="text-label-bold font-label-bold mt-1">حسابي</span>
+</a>
+</nav>
+<script>
+        // Micro-interactions and effects
+        document.querySelectorAll('a, button').forEach(el => {
+            el.addEventListener('mousedown', () => {
+                el.style.transform = 'scale(0.95)';
+            });
+            el.addEventListener('mouseup', () => {
+                el.style.transform = 'scale(1)';
+            });
+            el.addEventListener('mouseleave', () => {
+                el.style.transform = 'scale(1)';
+            });
+        });
+
+        // Add glass effect on scroll for header
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            if (window.scrollY > 20) {
+                header.classList.add('shadow-md');
+            } else {
+                header.classList.remove('shadow-md');
+            }
+        });
+    </script>
+</body></html>

@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+
+<html dir="rtl" lang="ar"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;family=Noto+Sans+Arabic:wght@400;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-tertiary-fixed": "#131b2e",
+                    "surface-tint": "#be0037",
+                    "error-container": "#ffdad6",
+                    "secondary-fixed": "#ffdbca",
+                    "outline": "#906f70",
+                    "on-surface-variant": "#5c3f40",
+                    "surface-container-highest": "#e0e3e5",
+                    "primary-container": "#e11d48",
+                    "on-primary": "#ffffff",
+                    "surface-variant": "#e0e3e5",
+                    "inverse-primary": "#ffb3b6",
+                    "tertiary-fixed-dim": "#bec6e0",
+                    "surface-container-lowest": "#ffffff",
+                    "surface": "#f7f9fb",
+                    "tertiary": "#535b71",
+                    "surface-dim": "#d8dadc",
+                    "secondary-fixed-dim": "#ffb690",
+                    "on-primary-container": "#fffaf9",
+                    "on-primary-fixed": "#40000c",
+                    "on-secondary-container": "#5c2400",
+                    "on-secondary-fixed": "#341100",
+                    "inverse-on-surface": "#eff1f3",
+                    "secondary-container": "#fd761a",
+                    "outline-variant": "#e5bdbe",
+                    "on-error": "#ffffff",
+                    "tertiary-container": "#6c738a",
+                    "on-error-container": "#93000a",
+                    "primary-fixed-dim": "#ffb3b6",
+                    "on-primary-fixed-variant": "#920028",
+                    "inverse-surface": "#2d3133",
+                    "background": "#f7f9fb",
+                    "on-background": "#191c1e",
+                    "surface-container": "#eceef0",
+                    "on-tertiary-fixed-variant": "#3f465c",
+                    "on-tertiary-container": "#fcfaff",
+                    "primary-fixed": "#ffdada",
+                    "on-tertiary": "#ffffff",
+                    "surface-bright": "#f7f9fb",
+                    "error": "#ba1a1a",
+                    "tertiary-fixed": "#dae2fd",
+                    "surface-container-high": "#e6e8ea",
+                    "surface-container-low": "#f2f4f6",
+                    "on-secondary-fixed-variant": "#783200",
+                    "secondary": "#9d4300",
+                    "primary": "#b80035",
+                    "on-secondary": "#ffffff",
+                    "on-surface": "#191c1e"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "stack-sm": "8px",
+                    "gutter": "12px",
+                    "stack-lg": "24px",
+                    "stack-md": "16px",
+                    "margin-mobile": "16px",
+                    "margin-desktop": "32px",
+                    "base": "4px"
+            },
+            "fontFamily": {
+                    "title-lg": ["Manrope", "Noto Sans Arabic"],
+                    "headline-md": ["Manrope", "Noto Sans Arabic"],
+                    "body-md": ["Manrope", "Noto Sans Arabic"],
+                    "label-bold": ["Manrope", "Noto Sans Arabic"],
+                    "display-lg": ["Manrope", "Noto Sans Arabic"],
+                    "price-lg": ["Manrope", "Noto Sans Arabic"],
+                    "display-lg-mobile": ["Manrope", "Noto Sans Arabic"],
+                    "body-sm": ["Manrope", "Noto Sans Arabic"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            font-family: 'Noto Sans Arabic', sans-serif;
+            background-color: #f7f9fb;
+        }
+        .glass-effect {
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+        .bento-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 12px;
+        }
+        .bento-item-large {
+            grid-column: span 2;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="text-on-background">
+<!-- TopAppBar -->
+<header class="docked full-width top-0 sticky z-50 bg-surface/80 backdrop-blur-md border-b border-white/10 shadow-sm flex justify-between items-center w-full px-margin-mobile h-16">
+<div class="flex items-center gap-4">
+<button class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-primary-container/10 transition-colors active:scale-95 duration-150">
+<span class="material-symbols-outlined text-primary">menu</span>
+</button>
+<h1 class="text-headline-md-mobile font-headline-md-mobile font-extrabold text-primary">تخفيضات سيدي بوزيد</h1>
+</div>
+<button class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-primary-container/10 transition-colors active:scale-95 duration-150">
+<span class="material-symbols-outlined text-primary">search</span>
+</button>
+</header>
+<main class="pb-24 pt-4 px-margin-mobile space-y-stack-lg max-w-2xl mx-auto">
+<!-- Points & Rewards Entry -->
+<section class="grid grid-cols-2 gap-gutter">
+<div class="bg-primary-container rounded-xl p-4 flex flex-col justify-between text-on-primary shadow-lg relative overflow-hidden group active:scale-95 transition-transform">
+<div class="z-10">
+<span class="font-label-bold text-label-bold opacity-90">النقاط متاعك</span>
+<div class="flex items-end gap-2 mt-1">
+<span class="font-display-lg-mobile text-display-lg-mobile">1,250</span>
+<span class="font-label-bold text-label-bold pb-1">نقطة</span>
+</div>
+</div>
+<div class="mt-4 z-10 flex items-center gap-2">
+<span class="text-label-bold font-label-bold">بدّل توا</span>
+<span class="material-symbols-outlined text-sm">arrow_forward</span>
+</div>
+<!-- Decorative Circle -->
+<div class="absolute -right-4 -bottom-4 w-20 h-20 bg-white/10 rounded-full group-hover:scale-150 transition-transform duration-500"></div>
+</div>
+<div class="bg-white border border-outline-variant/30 rounded-xl p-4 flex flex-col justify-between shadow-sm active:scale-95 transition-transform">
+<div>
+<span class="font-label-bold text-label-bold text-secondary">كوبونات رقمية</span>
+<div class="flex items-center gap-2 mt-1">
+<span class="material-symbols-outlined text-secondary-container" style="font-variation-settings: 'FILL' 1;">confirmation_number</span>
+<span class="font-headline-md text-headline-md text-on-surface">5 كوبونات</span>
+</div>
+</div>
+<div class="mt-4 flex items-center gap-2 text-on-surface-variant">
+<span class="text-label-bold font-label-bold">شوف الكوبونات</span>
+<span class="material-symbols-outlined text-sm">keyboard_arrow_left</span>
+</div>
+</div>
+</section>
+<!-- Flash Deals Section -->
+<section class="space-y-stack-md">
+<div class="flex justify-between items-center">
+<div class="flex items-center gap-2">
+<div class="bg-primary p-1.5 rounded-lg">
+<span class="material-symbols-outlined text-white text-lg" style="font-variation-settings: 'FILL' 1;">bolt</span>
+</div>
+<h2 class="font-headline-md text-headline-md text-on-surface">عروض الطيارة</h2>
+</div>
+<div class="bg-secondary-container/10 px-3 py-1 rounded-full flex items-center gap-2">
+<span class="text-secondary font-label-bold text-label-bold">باقي ساعتين</span>
+<span class="material-symbols-outlined text-secondary text-sm">schedule</span>
+</div>
+</div>
+<!-- Flash Deal Card -->
+<div class="bg-white rounded-[24px] overflow-hidden shadow-sm border border-outline-variant/10 relative">
+<div class="relative aspect-video">
+<img class="w-full h-full object-cover" data-alt="A high-quality studio photograph of a modern smartphone and wireless headphones set against a vibrant rose red and orange gradient background. The lighting is crisp and professional, emphasizing the sleek metallic textures of the gadgets. The overall aesthetic is clean, energetic, and high-tech, perfectly aligned with a premium digital marketplace brand." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAv3mPBudCnAr2SefjymngoKqiC_vh-5Mmwko1ixrZ95Ct5SkP_zOFlUaFdqxqYcsoDJYNqFU0ZuxNHAlHnyeCz54fTkhf6smrPVRTThoQs41hoRULVbdvyATjMOy13pSu01AfwfIasl9BqcOUc3vGpszUrlGsorfWyeJwVQirNwj7-VYFC3Ovwk97KHTedvwxIcwAPaHXWYqvEo8k0X_eRJFA7MXjfQpR3xV4PXs0xe8SGuPoKwtpcD52566Sn-izXF8K2dila4c3n"/>
+<div class="absolute top-4 left-4 glass-effect bg-white/80 px-3 py-1 rounded-full border border-white/20">
+<span class="text-primary font-bold text-label-bold">30%- تخفيض</span>
+</div>
+<div class="absolute bottom-4 right-4 bg-error text-white px-3 py-1 rounded-full text-label-bold font-label-bold animate-pulse">
+                        باقي 15 عرض فقط
+                    </div>
+</div>
+<div class="p-6 space-y-3">
+<div class="flex justify-between items-start">
+<div>
+<h3 class="font-title-lg text-title-lg text-on-surface">باكو التكنولوجيا المفرقع</h3>
+<p class="text-body-sm text-on-surface-variant">تلفون جديد + سمّاعات بلوتوث</p>
+</div>
+<div class="text-left">
+<span class="text-on-surface-variant line-through text-label-bold block">1200 DT</span>
+<span class="text-primary font-price-lg text-price-lg">850 DT</span>
+</div>
+</div>
+<div class="w-full bg-surface-container rounded-full h-2 overflow-hidden">
+<div class="bg-primary h-full rounded-full" style="width: 85%"></div>
+</div>
+<button class="w-full bg-primary text-white py-3 rounded-2xl font-headline-md text-headline-md hover:bg-surface-tint transition-colors active:scale-95 duration-200">
+                        أشري توا
+                    </button>
+</div>
+</div>
+</section>
+<!-- Top Ranking Section -->
+<section class="space-y-stack-md">
+<h2 class="font-headline-md text-headline-md text-on-surface flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary-container" style="font-variation-settings: 'FILL' 1;">workspace_premium</span>
+                أقوى 3 عروض اليوم
+            </h2>
+<div class="space-y-gutter">
+<!-- Ranking Item 1 -->
+<div class="flex items-center gap-4 bg-white p-3 rounded-2xl shadow-sm border border-outline-variant/10 active:bg-surface-container-low transition-colors">
+<div class="relative w-20 h-20 flex-shrink-0">
+<img class="w-full h-full object-cover rounded-xl" data-alt="A professional studio product shot of a pair of bright red athletic running shoes. The shoes are displayed dynamically against a neutral, high-key white background. The lighting is soft but highlights the intricate mesh texture and the vibrant primary red color of the brand's palette, evoking a sense of speed and premium quality." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAX_CznUUQA5KIqEDyD43EC7GyGXdUBmxbTRG3FKnO2MXGCAck4jeq2DIDWqkZQYUum5jnFEzHexGrwY3fEg90HEZ8jSTpbcE3g0yV1yD0iX8jR-OJi_JxTbIRgxjjCoanIqBvnGHMwi99B99I6vUNeaRmGgqwkSQLnO8pAfD4_gB3Emm5QB-guoKtu15ufFa8qe1pzkcX6nqcVI9ZETjfEgiTLBkmNBWnkw6EIHZGHA2U75C5C7PtEYwGTtY8WcQ9XvPJjWqd6RnHa"/>
+<div class="absolute -top-2 -right-2 w-7 h-7 bg-secondary-container text-white rounded-full flex items-center justify-center font-bold text-sm shadow-md">1</div>
+</div>
+<div class="flex-grow">
+<h4 class="font-title-lg text-title-lg text-on-surface">سبادري Nike آري</h4>
+<div class="flex items-center gap-2 mt-1">
+<span class="text-primary font-bold">145 DT</span>
+<span class="text-on-surface-variant text-label-bold">بلاصت 220 DT</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant">chevron_left</span>
+</div>
+<!-- Ranking Item 2 -->
+<div class="flex items-center gap-4 bg-white p-3 rounded-2xl shadow-sm border border-outline-variant/10 active:bg-surface-container-low transition-colors">
+<div class="relative w-20 h-20 flex-shrink-0">
+<img class="w-full h-full object-cover rounded-xl" data-alt="A modern, high-end espresso machine on a minimalist white countertop. The lighting is bright and airy, following a modern minimalism style. The machine has chrome accents that catch the light, and the overall color temperature is warm and inviting, fitting for a premium kitchen marketplace item." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBpHL-qd31dNhJzEwzcWLPLCDsRGGCVVVfxJC9-2dgbcEIGz_o5xdG8tn56g4Z2OA4uc0sMltu9OK2TS2AVDfuevBJEF-C98EgpUMJAxQ7LzTr9Q8l-RLn0DkRvd6_Budq5HKB16uE3Ahutf1su69opWRQvNwbVTY8omaJ_qtTW9uyMfVoFIHsNqgvO5tjnXkwg_xlzaaFb_M8ESnmH4UwIof2keT4tKu3fXC_vNxGFlw9DP_E2fPDQSqpjrxrNBSysam1UZRKPvqpV"/>
+<div class="absolute -top-2 -right-2 w-7 h-7 bg-slate-400 text-white rounded-full flex items-center justify-center font-bold text-sm shadow-md">2</div>
+</div>
+<div class="flex-grow">
+<h4 class="font-title-lg text-title-lg text-on-surface">ماكينة قهوة Express</h4>
+<div class="flex items-center gap-2 mt-1">
+<span class="text-primary font-bold">320 DT</span>
+<span class="text-on-surface-variant text-label-bold">بلاصت 450 DT</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant">chevron_left</span>
+</div>
+<!-- Ranking Item 3 -->
+<div class="flex items-center gap-4 bg-white p-3 rounded-2xl shadow-sm border border-outline-variant/10 active:bg-surface-container-low transition-colors">
+<div class="relative w-20 h-20 flex-shrink-0">
+<img class="w-full h-full object-cover rounded-xl" data-alt="A elegant luxury wristwatch positioned on a pristine white surface. The watch features a dark face with metallic rose gold markers. The lighting is high-contrast and dramatic, emphasizing the premium materials and precise engineering of the timepiece. The mood is sophisticated and exclusive." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDQ0WoPGaylnjvhDDPM1P1_ECl1uQtiujdFfpxXJb3GQe6-yBQfGYJFnWvAYWoeqZrLoxSvZVClAEvcNRv7rfl7374-W6tCC_SSN9iNelqf9yfiN_bcOfFvFpYZgSHJgkj9SOLSo_lx8Fue8McsJZOQKztxDOSUKdgC9zNA36RgNs1wbtaYNFwhzVaJ_rCxhxlzQmTqPQntJT13YEfXN55Q50ejm-rLBn7EdEhIBSlEtPap37HuD9GddrdbKbDM6rfa6YA2ZUk9yvd7"/>
+<div class="absolute -top-2 -right-2 w-7 h-7 bg-orange-700 text-white rounded-full flex items-center justify-center font-bold text-sm shadow-md">3</div>
+</div>
+<div class="flex-grow">
+<h4 class="font-title-lg text-title-lg text-on-surface">منقالة Casio كلاسيك</h4>
+<div class="flex items-center gap-2 mt-1">
+<span class="text-primary font-bold">180 DT</span>
+<span class="text-on-surface-variant text-label-bold">بلاصت 240 DT</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant">chevron_left</span>
+</div>
+</div>
+</section>
+<!-- More Deals Bento Grid -->
+<section class="space-y-stack-md">
+<h2 class="font-headline-md text-headline-md text-on-surface">عروض أخرى تعجبك</h2>
+<div class="bento-grid">
+<div class="bg-white p-4 rounded-[24px] shadow-sm border border-outline-variant/10">
+<img class="w-full aspect-square object-cover rounded-2xl mb-3" data-alt="A pair of stylish, modern sunglasses resting on a clean white surface with sharp, artistic shadows. The scene is brightly lit with a high-key summer vibe, emphasizing the glossy black frames and dark lenses. The aesthetic is fashionable and minimalist." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDJ8AEAyaA-ACL7wggBZx3P8j_bRwKrMYja5O1EOHI0c8RKyFpX-EsUvkBUmCCpdzzo6E9GkkcjVxFLxudo5yrxVBt55m2Wz0FRRI160FvCXtM6Y1xlYwMihAVYZYM4HPxFdOzl__OjNz5Gj_XFcg5eHAftGUqwnQmA8VLYA2zKqL__Sg7TR152PCj7zkZgMhmAWF0g6lzPAObqCPppPnf150H3JRruXSTk6faxAXWHuHPbfHXZj67ChTe9IlPJMRWgCbyn1v3XxmYE"/>
+<span class="text-primary font-bold block">55 DT</span>
+<p class="text-body-sm text-on-surface truncate">نواظر شمسية</p>
+</div>
+<div class="bg-white p-4 rounded-[24px] shadow-sm border border-outline-variant/10">
+<img class="w-full aspect-square object-cover rounded-2xl mb-3" data-alt="A vintage-style instant camera in a soft cream color, displayed against a bright, airy background with soft orange and red accents in the periphery. The image has a playful, nostalgic yet modern feel, perfect for a lifestyle marketplace section." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDQOdGOL6Rmy4OJwHfjfMBh-Ysm8jidVXvWceLT3AcTZ9XSzk85fOrOY9yTk8_oaW9M5JjKo0gmvhHXXGg1d68cVE1wXiFP36i2sI3oUKpUHWsCclUdroyTJUf3f4zFbfPp9uKfWONO3HjkoJ9nlGkBnDGDGmTetf74vBmRy7QWfAaZC4h6GUlsX7UL1GandXjj24C3k5Se6D6UHZ0TeiWojN0YAhtPxpYUHYy4_foE5ZXuNuxFJLWW3zLnfC7-024UPOPg7T6_qtWc"/>
+<span class="text-primary font-bold block">210 DT</span>
+<p class="text-body-sm text-on-surface truncate">كاميرا فورية</p>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 py-3 pb-safe bg-surface/80 backdrop-blur-md border-t border-white/10 shadow-[0px_-4px_20px_rgba(15,23,42,0.05)] rounded-t-xl">
+<button class="flex flex-col items-center justify-center text-primary bg-primary-fixed/20 rounded-xl px-3 py-1 active:scale-90 transition-transform duration-200">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">home</span>
+<span class="text-label-bold font-label-bold">الرئيسية</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-surface-variant hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined">explore</span>
+<span class="text-label-bold font-label-bold">إكتشف</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-surface-variant hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined">favorite</span>
+<span class="text-label-bold font-label-bold">المفضلة</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-surface-variant hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined">notifications</span>
+<span class="text-label-bold font-label-bold">التنبيهات</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-surface-variant hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined">person</span>
+<span class="text-label-bold font-label-bold">حسابي</span>
+</button>
+</nav>
+<script>
+        // Simple scale interaction for cards
+        document.querySelectorAll('.bg-white.rounded-\\[24px\\]').forEach(card => {
+            card.addEventListener('touchstart', () => {
+                card.style.transform = 'scale(0.98)';
+                card.style.transition = 'transform 0.2s cubic-bezier(0.175, 0.885, 0.32, 1.275)';
+            });
+            card.addEventListener('touchend', () => {
+                card.style.transform = 'scale(1)';
+            });
+        });
+    </script>
+</body></html>

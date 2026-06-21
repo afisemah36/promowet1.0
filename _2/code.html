@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+
+<html dir="rtl" lang="ar"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                "on-error-container": "#93000a",
+                "surface-dim": "#d8dadc",
+                "on-primary-fixed": "#40000c",
+                "secondary-fixed": "#ffdbca",
+                "on-secondary-fixed": "#341100",
+                "surface-tint": "#be0037",
+                "on-tertiary-fixed-variant": "#3f465c",
+                "surface-container-lowest": "#ffffff",
+                "on-primary-fixed-variant": "#920028",
+                "surface-container-high": "#e6e8ea",
+                "background": "#f7f9fb",
+                "on-secondary": "#ffffff",
+                "on-surface-variant": "#5c3f40",
+                "surface": "#f7f9fb",
+                "on-error": "#ffffff",
+                "primary-fixed-dim": "#ffb3b6",
+                "inverse-on-surface": "#eff1f3",
+                "surface-bright": "#f7f9fb",
+                "tertiary-container": "#6c738a",
+                "surface-container": "#eceef0",
+                "error": "#ba1a1a",
+                "tertiary": "#535b71",
+                "on-tertiary-fixed": "#131b2e",
+                "tertiary-fixed": "#dae2fd",
+                "primary-container": "#e11d48",
+                "primary": "#b80035",
+                "tertiary-fixed-dim": "#bec6e0",
+                "on-surface": "#191c1e",
+                "surface-container-low": "#f2f4f6",
+                "outline": "#906f70",
+                "secondary-container": "#fd761a",
+                "surface-container-highest": "#e0e3e5",
+                "primary-fixed": "#ffdada",
+                "inverse-primary": "#ffb3b6",
+                "on-tertiary": "#ffffff",
+                "secondary-fixed-dim": "#ffb690",
+                "on-background": "#191c1e",
+                "surface-variant": "#e0e3e5",
+                "error-container": "#ffdad6",
+                "on-primary-container": "#fffaf9",
+                "on-primary": "#ffffff",
+                "on-secondary-container": "#5c2400",
+                "on-secondary-fixed-variant": "#783200",
+                "inverse-surface": "#2d3133",
+                "on-tertiary-container": "#fcfaff",
+                "outline-variant": "#e5bdbe",
+                "secondary": "#9d4300"
+            },
+            "borderRadius": {
+                "DEFAULT": "0.25rem",
+                "lg": "0.5rem",
+                "xl": "0.75rem",
+                "full": "9999px"
+            },
+            "spacing": {
+                "stack-md": "16px",
+                "stack-lg": "24px",
+                "stack-sm": "8px",
+                "margin-mobile": "16px",
+                "base": "4px",
+                "gutter": "12px",
+                "margin-desktop": "32px"
+            },
+            "fontFamily": {
+                "body-md": ["Manrope"],
+                "price-lg": ["Manrope"],
+                "display-lg-mobile": ["Manrope"],
+                "title-lg": ["Manrope"],
+                "label-bold": ["Manrope"],
+                "headline-md": ["Manrope"],
+                "display-lg": ["Manrope"],
+                "body-sm": ["Manrope"]
+            },
+            "fontSize": {
+                "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                "price-lg": ["22px", {"lineHeight": "28px", "fontWeight": "800"}],
+                "display-lg-mobile": ["24px", {"lineHeight": "32px", "fontWeight": "800"}],
+                "title-lg": ["18px", {"lineHeight": "24px", "fontWeight": "600"}],
+                "label-bold": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "700"}],
+                "headline-md": ["20px", {"lineHeight": "28px", "fontWeight": "700"}],
+                "display-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                "body-sm": ["14px", {"lineHeight": "20px", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Manrope', sans-serif; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-effect {
+            backdrop-filter: blur(12px);
+            background: rgba(255, 255, 255, 0.8);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface antialiased overflow-x-hidden">
+<!-- Top AppBar -->
+<header class="bg-surface/80 dark:bg-surface/80 backdrop-blur-md shadow-sm fixed top-0 sticky z-50 flex justify-between items-center w-full px-margin-mobile h-16 border-b border-white/10">
+<button class="text-primary hover:bg-primary-container/10 transition-colors p-2 rounded-full active:scale-95 transition-transform duration-150">
+<span class="material-symbols-outlined">menu</span>
+</button>
+<h1 class="text-headline-md-mobile font-headline-md-mobile font-extrabold text-primary">تخفيضات سيدي بوزيد</h1>
+<button class="text-primary hover:bg-primary-container/10 transition-colors p-2 rounded-full active:scale-95 transition-transform duration-150">
+<span class="material-symbols-outlined">search</span>
+</button>
+</header>
+<main class="pb-32">
+<!-- Hero Image Gallery -->
+<section class="relative w-full h-[397px] bg-surface-container overflow-hidden">
+<img alt="Product Showcase" class="w-full h-full object-cover" data-alt="A high-quality lifestyle photograph of a modern tech product displayed on a sleek white pedestal in a professional studio setting. The lighting is soft and bright, creating a clean light-mode aesthetic. Vivid accents of rose red and orange are used in the background props to maintain the brand identity. The overall mood is vibrant, high-energy, and modern, reflecting a premium marketplace vibe." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBoBJNHIav6YEwAHFaMeGm9UmsuWi7n-P2eh2SXC4NvGkeCLE0qJ4E3VBbPGWT5uShBrnM_JlK0m2M0SfB8GxsQlit-2gVhA7qNTx3_bmyaSShXBMRRdw3nZm0aIlnO3O46KpCnAftkiYReqDs7rJW51Xs7A-nqmlNQo5AV24UJVN2GzaInbDA0YfFfDPPT4NHs9dlCQkr--03Ur41lC8RSxPyuUuXzMtvRuEImllyc0lC-vrjDrcKfzL72zN0gzwKpP6BUbNLzzUag"/>
+<div class="absolute top-4 right-4 glass-effect px-4 py-2 rounded-full shadow-lg">
+<span class="text-label-bold font-label-bold text-secondary-container flex items-center gap-1">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">verified</span>
+                    عرض موثوق
+                </span>
+</div>
+<div class="absolute bottom-4 left-4 flex gap-2">
+<div class="w-2 h-2 rounded-full bg-primary"></div>
+<div class="w-2 h-2 rounded-full bg-white/60"></div>
+<div class="w-2 h-2 rounded-full bg-white/60"></div>
+</div>
+</section>
+<!-- Main Content Canvas -->
+<div class="px-margin-mobile -mt-8 relative z-10">
+<div class="bg-surface-container-lowest rounded-[24px] p-6 shadow-[0px_4px_20px_rgba(15,23,42,0.05)] border border-white/10">
+<!-- Pricing & Badge -->
+<div class="flex justify-between items-start mb-4">
+<div class="flex flex-col">
+<span class="text-primary font-price-lg text-price-lg">120.000 DT</span>
+<span class="text-on-surface-variant line-through text-body-sm">180.000 DT</span>
+</div>
+<div class="bg-secondary-container text-white px-4 py-1 rounded-full font-label-bold text-label-bold flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">schedule</span>
+                        يوفى بعد 3 أيام
+                    </div>
+</div>
+<!-- Title and Description -->
+<h2 class="text-headline-md font-headline-md mb-3 text-on-surface">أقوى تشكيلة ملابس صيفية - عرض يهبّل!</h2>
+<p class="text-body-md font-body-md text-on-surface-variant leading-relaxed mb-6">
+                    شيّخ روحك بأقوى عرض في سيدي بوزيد! جبنالكم سلع هبال وبأرخص الأسعار في السوق. قطايع طيارة وتناسب ذوقك، ما تفوّتش الفرصة وجينا للمحل توّا قبل ما يوفى الستوك. الجودة مضمونة والسّوم لا يقاوم.
+                </p>
+<!-- Urgent Micro-copy -->
+<div class="flex items-center gap-2 text-secondary font-label-bold text-label-bold mb-8 animate-pulse">
+<span class="material-symbols-outlined">local_fire_department</span>
+                    ما تفوّتش العرض هذا، الكمية محدودة برشة!
+                </div>
+<!-- Store Info Bento -->
+<div class="grid grid-cols-1 gap-4 mb-8">
+<div class="flex items-center gap-4 p-4 bg-surface-container-low rounded-[16px]">
+<div class="w-12 h-12 rounded-full bg-primary-fixed flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">storefront</span>
+</div>
+<div>
+<p class="text-label-bold font-label-bold text-on-surface-variant">المحل</p>
+<p class="text-title-lg font-title-lg">بوتيك الأناقة - سيدي بوزيد</p>
+</div>
+</div>
+<div class="flex items-center gap-4 p-4 bg-surface-container-low rounded-[16px]">
+<div class="w-12 h-12 rounded-full bg-primary-fixed flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">location_on</span>
+</div>
+<div>
+<p class="text-label-bold font-label-bold text-on-surface-variant">العنوان</p>
+<p class="text-title-lg font-title-lg">شارع الجمهورية، سيدي بوزيد 9100</p>
+</div>
+</div>
+</div>
+<!-- Interactive Map Section -->
+<div class="w-full h-48 rounded-[24px] overflow-hidden mb-8 relative border border-white/10 group">
+<img alt="Map location of the store in Sidi Bouzid" class="w-full h-full object-cover grayscale opacity-80 group-hover:grayscale-0 transition-all duration-500" data-location="Sidi Bouzid, Tunisia" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBeiLtjQZikEeau7Kf1zzhMD0KgahVEtTflZA-t48UcuRpgvFK6mj8aJfp6iU1JEk2VnGFw2Dl9kX5GQLFTP1loBp1RSzYQJ69SsuOdSGSxyK5G1rWIbzqJn8NpWU9VjBz5J49mqwdMD_anToMqXHbkPxQlbbl9xrA0Ej7L4aZKp-ycPzjWJ10S5Lay8bUXd7pqJiagCTAFhVYGoYSKlKK04Iq3WW0AlPD6flZU3_r4z9AresNWb3vz4_hVO2lPMPSq0BB4L9hc76ep"/>
+<div class="absolute inset-0 flex items-center justify-center pointer-events-none">
+<div class="w-12 h-12 bg-primary rounded-full flex items-center justify-center shadow-lg border-4 border-white">
+<span class="material-symbols-outlined text-white">pin_drop</span>
+</div>
+</div>
+<div class="absolute bottom-2 left-2 right-2 glass-effect py-2 px-4 rounded-xl text-center text-label-bold text-on-surface-variant">
+                        إنقر لتكبير الخريطة
+                    </div>
+</div>
+</div>
+</div>
+</main>
+<!-- Navigation & CTA Shell -->
+<div class="fixed bottom-0 left-0 w-full z-50 bg-surface/80 backdrop-blur-md shadow-[0px_-4px_20px_rgba(15,23,42,0.05)] border-t border-white/10 px-4 py-4 pb-safe flex flex-col gap-3">
+<!-- Floating Action Buttons Layer -->
+<div class="flex gap-3 w-full">
+<button class="flex-1 bg-primary text-white h-14 rounded-[16px] font-title-lg text-title-lg flex items-center justify-center gap-2 active:scale-95 transition-transform shadow-lg shadow-primary/20">
+<span class="material-symbols-outlined">call</span>
+                إتصل توّا
+            </button>
+<button class="flex-1 bg-white border-2 border-primary text-primary h-14 rounded-[16px] font-title-lg text-title-lg flex items-center justify-center gap-2 active:scale-95 transition-transform">
+<span class="material-symbols-outlined">directions</span>
+                إمشي للمحل
+            </button>
+</div>
+<!-- Hidden on sub-pages as per "The Destination Rule" - but keeping for layout structure reference if needed.
+             Since this is a details page, we prioritize the focused CTAs over global navigation. -->
+</div>
+<!-- Micro-interactions Script -->
+<script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // Heart toggle interaction
+            const buttons = document.querySelectorAll('button');
+            buttons.forEach(btn => {
+                btn.addEventListener('click', function() {
+                    this.classList.add('scale-95');
+                    setTimeout(() => this.classList.remove('scale-95'), 150);
+                });
+            });
+
+            // Smooth entrance for card content
+            const card = document.querySelector('.bg-surface-container-lowest');
+            card.style.opacity = '0';
+            card.style.transform = 'translateY(20px)';
+            setTimeout(() => {
+                card.style.transition = 'all 0.6s cubic-bezier(0.16, 1, 0.3, 1)';
+                card.style.opacity = '1';
+                card.style.transform = 'translateY(0)';
+            }, 100);
+        });
+    </script>
+</body></html>
